@@ -1,0 +1,36 @@
+img {
+    width: 300px;
+    transition: transform 1s cubic-bezier(0, 0.75, 0.07, 1.05);
+}
+img:hover{
+    transform: scale(110%);
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color:darkcyan;
+    color: #ffffff;
+    
+
+}
+div{
+    width: 700px;
+    margin: 0 auto;
+}
+h1,h2{
+text-align: center;
+}
+p{
+    text-align: justify
+    ;
+}
+h1{
+    animation: color-change 5s infinite;
+}
+@keyframes color-change{
+    0%{color: aqua;}
+    50%{color: blue;}
+    100%{color: aqua;}
+}
+
+
